@@ -1,146 +1,42 @@
----
-title: Projects
-description: Selected systems, reliability, and tooling work.
----
+<header class="page-intro"><p class="eyebrow">Projects</p><h1>Things I’ve built.</h1><p class="page-lead">Desktop tools, systems software, and a few experiments. Each starts with something I wanted to work better.</p></header>
 
-# Projects
+<section aria-labelledby="desktop-title">
+  <div class="section-heading"><h2 id="desktop-title">On the Linux desktop</h2><span class="section-note">Useful tools, close at hand.</span></div>
+  <article class="project-detail" id="dwarfsctl">
+    <div><p class="eyebrow">Images &amp; archives</p><h3>DwarFSctl</h3><p>Create, inspect, mount, and extract compressed DwarFS images. Dolphin integration, a tray app, and the standalone DwarFS Utility share the same engine and settings.</p><p>The Contents view lets you explore the folders inside an image by size. Mounted images appear in Dolphin’s Places, alongside the rest of your desktop.</p><p class="project-meta">C++ · Qt 6 · KDE Frameworks</p><div class="project-links"><a href="https://dwfs.entropy.quest/">Website &amp; downloads <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/dwarfsctl">Source</a></div></div>
+    <figure><a href="../assets/dwarfsctl-contents.webp"><img src="../assets/dwarfsctl-contents.webp" width="1100" height="760" alt="DwarFS Utility displaying the Content Rings map of a sample image"></a><figcaption>Sample project files, shown with KDE’s Breeze style.</figcaption></figure>
+  </article>
+  <article class="project-detail" id="plainwright">
+    <div><p class="eyebrow">Writing &amp; documents</p><h3>Plainwright</h3><p>A calm, native KDE Markdown editor. Read and edit formatted text in one surface, with contextual tools for headings, lists, tables, and links. The Markdown source stays accessible.</p><p>Work with local images, equations, and Mermaid diagrams, then preview and export a PDF. Documents remain ordinary files, without an account or a proprietary document database.</p><p class="project-meta">Free to use · Proprietary license · Private application source</p><div class="project-links"><a href="https://github.com/UglyEgg/Plainwright">Project &amp; documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/Plainwright/releases/latest">Downloads</a></div></div>
+    <figure><a href="../assets/plainwright.webp"><img src="../assets/plainwright.webp" width="1100" height="820" alt="Plainwright editing an illustrated Markdown document with prose, an image, and a table" loading="lazy"></a><figcaption>The public repository distributes releases and documentation.</figcaption></figure>
+  </article>
+  <article class="project-detail" id="plasma-vpn">
+    <div><p class="eyebrow">Networking / Public alpha</p><h3>Plasma VPN</h3><p>A native KDE Plasma client built around Proton’s official Linux VPN Core. A Kirigami Control Center brings server browsing, connection information, and settings into the desktop.</p><p>Independent community software; not affiliated with or endorsed by Proton.</p><p class="project-meta">C++ · Qt 6 · Kirigami · Python</p><div class="project-links"><a href="https://github.com/UglyEgg/proton-vpn-kde">Explore the project <span aria-hidden="true">↗</span></a></div></div>
+    <figure><a href="../assets/plasma-vpn.webp"><img src="../assets/plasma-vpn.webp" width="900" height="560" alt="Plasma VPN’s connected-route overview" loading="lazy"></a><figcaption>Demo backend. Simulated connection; no real account or tunnel.</figcaption></figure>
+  </article>
+  <article class="project-detail" id="boot-story">
+    <div><p class="eyebrow">Startup &amp; diagnostics</p><h3>Boot Story</h3><p>A visual explanation of a systemd boot. See the startup phases, the dependency chain that determined when the desktop was ready, and how this boot compares with previous ones.</p><p>Long activations are shown separately from the critical path, so “slow” doesn’t automatically mean “caused the delay.”</p><p class="project-meta">C++ · Qt 6 · Kirigami · systemd</p><div class="project-links"><a href="https://github.com/UglyEgg/boot-story">Explore the project <span aria-hidden="true">↗</span></a><a href="https://store.kde.org/p/2370130">KDE Store</a></div></div>
+    <figure><a href="../assets/boot-story.webp"><img src="../assets/boot-story.webp" width="1000" height="764" alt="Boot Story with startup timeline, critical path, and boot history" loading="lazy"></a></figure>
+  </article>
+  <article class="project-detail" id="zram-monitor">
+    <div><p class="eyebrow">Memory &amp; compression</p><h3>zRAM Monitor</h3><p>A compact Plasma widget that connects the numbers: uncompressed pages, their physical RAM cost, memory saved, and pressure on the system.</p><p>It makes memory compression easier to understand without needing several separate monitoring screens.</p><p class="project-meta">QML · KDE Plasma 6</p><div class="project-links"><a href="https://github.com/UglyEgg/zram-monitor">Explore the project <span aria-hidden="true">↗</span></a><a href="https://store.kde.org/p/2370040">KDE Store</a></div></div>
+    <figure class="compact-image"><a href="../assets/zram-monitor.webp"><img src="../assets/zram-monitor.webp" width="430" height="350" alt="zRAM Monitor’s connected memory map and pressure history" loading="lazy"></a></figure>
+  </article>
+</section>
 
-This is a selection of projects that reflect how I tend to approach systems work: deterministic behavior, explicit boundaries, observable state, and failure handling that is designed in rather than added later.
+<section class="tools-section" aria-labelledby="tools-title">
+  <div class="section-heading"><h2 id="tools-title">Under the surface</h2><span class="section-note">Systems &amp; developer tools</span></div>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/rmu">RMU <span aria-hidden="true">↗</span></a></h3><div><p>A recoverable alternative to <code>rm</code>. Move files into the desktop’s standard Trash and manage recovery with <code>rmuctl</code>. Explicit deletion modes remain permanent.</p><span class="project-meta">Rust · Linux</span></div></article>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/crushr">crushr <span aria-hidden="true">↗</span></a></h3><div><p>An archive system focused on verifiable integrity and recovery under corruption. It distinguishes verified data from damaged or unverifiable results.</p><span class="project-meta">Rust · Archive format development</span></div></article>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/podCI">podCI <span aria-hidden="true">↗</span></a></h3><div><p>A local-first CI runner using Podman to keep build and test environments consistent across machines. Currently in stabilization, with active development paused.</p><span class="project-meta">Rust · Podman</span></div></article>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/termgrid-core">termgrid-core <span aria-hidden="true">↗</span></a></h3><div><p>A terminal grid state engine with explicit Unicode width handling and damage tracking. Rendering state stays separate from the backend that displays it.</p><span class="project-meta">Rust · Library</span></div></article>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/spdx-tools">SPDX Headers <span aria-hidden="true">↗</span></a></h3><div><p>Audit, add, and maintain SPDX license headers in Python projects, including checks that run before a commit.</p><span class="project-meta">Python · Developer tooling</span></div></article>
+</section>
 
-Most of them sit somewhere between systems engineering, reliability work, and product design. They are less about collecting features and more about making behavior understandable, repeatable, and resilient over time.
+<section class="tools-section" aria-labelledby="personal-tools-title">
+  <div class="section-heading"><h2 id="personal-tools-title">For the things I use</h2><span class="section-note">Music &amp; reading</span></div>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/rockbox-music">rockbox-music <span aria-hidden="true">↗</span></a></h3><div><p>Validate an archival FLAC library, generate a portable Opus mirror, and sync it to a Rockbox player with preflight and verification checks.</p><span class="project-meta">Python · Linux · Rockbox</span></div></article>
+  <article class="tool-row"><h3><a href="https://github.com/UglyEgg/linkwarden-koreader">Linkwarden Reader <span aria-hidden="true">↗</span></a></h3><div><p>A Linkwarden library inside KOReader, with offline articles and reading-state synchronization. A public release candidate still awaiting complete Kindle acceptance testing.</p><span class="project-meta">Lua · KOReader · Release candidate</span></div></article>
+</section>
 
-## Crushr
-
-**Deterministic archive and recovery system**
-
-Crushr is an archive/compression project built around verifiable integrity, deterministic behavior, and explicit recovery boundaries.
-
-It started from a simple observation: most archive tooling does well when everything is healthy, but the interesting design questions usually appear when data is damaged, metadata is incomplete, or recovery matters more than happy-path extraction.
-
-### Why this exists
-
-The project explores what happens when you treat an archive less like a passive file container and more like a system with contracts, invariants, and diagnosable failure states.
-
-### What it demonstrates
-
-- systems design under failure and corruption pressure
-- deterministic pipelines and reproducible outputs
-- format evolution with compatibility in mind
-- a bias toward introspection, verification, and explicit recovery behavior
-
-### Key ideas
-
-- self-identifying blocks and recovery-oriented structure
-- verified manifests and integrity-first design
-- explicit salvage modes instead of silent guesswork
-- tooling for introspection, validation, and experimentation
-
-**Tech:** Rust, zstd, BLAKE3, structured CLI tooling
-
-**Links**  
-[Project Site](https://crushr.entropy.quest) · [GitHub](https://github.com/UglyEgg/crushr)
-
----
-
-## podCI
-
-**Deterministic local CI harness**
-
-podCI is a reproducible CI harness built around rootless containers, pinned environments, and deterministic execution paths.
-
-The problem it addresses is familiar to most infrastructure teams: local validation and CI often drift apart just enough to waste time, create ambiguity, and turn simple failures into environment archaeology.
-
-### Why this exists
-
-The project is meant to tighten the gap between local and CI behavior so that builds, checks, and packaging steps behave consistently and are easier to reason about.
-
-### What it demonstrates
-
-- reproducible tooling and environment control
-- release hygiene and deterministic packaging
-- operational thinking applied to developer workflows
-- reducing ambiguity in build and validation paths
-
-### Key ideas
-
-- pinned containerized execution
-- clean, explicit release checks
-- predictable artifact handling
-- minimizing glue logic in favor of clearer built-in behavior
-
-**Tech:** Rust, Podman, Alpine, Bash, CI/CD tooling
-
-**Links**  
-[Project Site](https://podci.entropy.quest) · [GitHub](https://github.com/UglyEgg/podci)
-
----
-
-## termgrid-core
-
-**Deterministic terminal grid engine**
-
-termgrid is a standalone Rust crate for deterministic terminal rendering, built to support consistent display behavior across different runtimes and frontends.
-
-It grew out of a practical need: terminal applications often become harder to reason about once output, layout, and rendering behavior start getting mixed together.
-
-### Why this exists
-
-The goal is to make terminal state explicit and stable enough that higher-level applications can build on it without treating rendering as a pile of side effects.
-
-### What it demonstrates
-
-- clean separation between rendering state and runtime behavior
-- systems-level thinking applied to UI surfaces
-- contract-oriented design for reusable infrastructure
-- attention to portability and predictable output
-
-### Key ideas
-
-- grid-state abstraction as the canonical display surface
-- deterministic rendering behavior
-- reusable engine design decoupled from any single app
-- support for more complex terminal-facing systems over time
-
-**Tech:** Rust, terminal rendering, UTF-8/UI infrastructure
-
-**Links**  
-[Project Site](https://termgrid.entropy.quest) · [GitHub](https://github.com/UglyEgg/termgrid-core)
-
----
-
-## clipkit / strad
-
-**Content synchronization and dotfile management**
-
-clipkit is a vendorable crate for managing synchronized content snippets, while strad builds on similar principles for more opinionated dotfile management.
-
-Both projects come from the same general concern: configuration and small synchronized artifacts tend to become messy quickly unless authenticity, storage boundaries, and change behavior are treated explicitly.
-
-### Why this exists
-
-These projects explore how to handle sync, authenticity, and private configuration in a way that remains understandable and maintainable instead of gradually turning into convenience-driven drift.
-
-### What they demonstrate
-
-- security-conscious systems design
-- deterministic plan and manifest handling
-- careful treatment of trust, encryption, and authenticity
-- product thinking applied to low-level tooling
-
-### Key ideas
-
-- manifest-driven behavior
-- explicit key and authenticity handling
-- ciphertext-oriented storage boundaries
-- minimizing magic in favor of inspectable behavior
-
-**Tech:** Rust, age, BLAKE3, manifest/plan tooling
-
-**Links**  
-[GitHub](https://github.com/UglyEgg)
-
-## What these projects have in common
-
-The projects vary, but the through-line is usually the same: I’m interested in systems where behavior needs to stay understandable under stress, change, and long-term use.
-
-That tends to lead me toward explicit contracts, observable state, deterministic behavior, and tooling that makes failure easier to diagnose instead of easier to ignore.
+<p class="section-tail">This is a selection. <a href="https://github.com/UglyEgg?tab=repositories">Browse my public repositories on GitHub <span aria-hidden="true">↗</span></a></p>

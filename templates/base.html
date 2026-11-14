@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:type" content="$og_type">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:site_name" content="Rich Majewski">
+  <link rel="icon" href="${root}assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${root}assets/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Rich Majewski — Writing" href="${root}feed.xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="identity" href="$root" aria-label="Rich Majewski, home"><span class="monogram" aria-hidden="true">rm.</span><span>Rich Majewski</span></a>
+    <nav aria-label="Main navigation">$navigation</nav>
+  </header>
+  <main id="main" class="wrap $page_class">$content</main>
+  <footer class="site-footer wrap">
+    <div><a class="footer-name" href="$root">Rich Majewski</a><p>Systems, software, and the work of making them useful.</p></div>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/UglyEgg">GitHub</a>
+      <a href="https://www.linkedin.com/in/richardmajewski">LinkedIn</a>
+      <a href="${root}about/#contact">Contact</a>
+      <a href="${root}about/#resume">Résumé</a>
+      <a href="${root}feed.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>
