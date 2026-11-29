@@ -3,8 +3,23 @@
 <section aria-labelledby="desktop-title">
   <div class="section-heading"><h2 id="desktop-title">On the Linux desktop</h2><span class="section-note">Useful tools, close at hand.</span></div>
   <article class="project-detail" id="dwarfsctl">
-    <div><p class="eyebrow">Images &amp; archives</p><h3>DwarFSctl</h3><p>Create, inspect, mount, and extract compressed DwarFS images. Dolphin integration, a tray app, and the standalone DwarFS Utility share the same engine and settings.</p><p>The Contents view lets you explore the folders inside an image by size. Mounted images appear in Dolphin’s Places, alongside the rest of your desktop.</p><p class="project-meta">C++ · Qt 6 · KDE Frameworks</p><div class="project-links"><a href="https://dwfs.entropy.quest/">Website &amp; downloads <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/dwarfsctl">Source</a></div></div>
+    <div><p class="eyebrow">Images &amp; archives</p><h3>DwarFSctl</h3><p>Create, inspect, mount, and extract compressed DwarFS images. Dolphin integration, a tray app, and the standalone DwarFS Utility share the same engine and settings.</p><p>The Contents view lets you explore the folders inside an image by size. Mounted images appear in Dolphin’s Places, alongside the rest of your desktop.</p><p class="project-meta">C++ · Qt 6 · KDE Frameworks</p><div class="project-links"><a href="https://dwfs.entropy.quest/">Website &amp; downloads <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/dwarfsctl">Source</a></div>
+      <button class="case-study-trigger" id="dwarfsctl-case-study-trigger" type="button" aria-haspopup="dialog" hidden>Read the case study</button>
+      <details class="case-study-fallback" id="dwarfsctl-case-study-fallback">
+        <summary>Read the case study</summary>
+        <section class="case-study-text prose" aria-labelledby="dwarfsctl-case-study">
+          <h4 id="dwarfsctl-case-study">Making compressed images feel native in KDE</h4>
+          <p>I wanted compressed filesystem images to feel like ordinary files in KDE Plasma. I moved the backend from Rust to C++ so it could read and extract images through the upstream DwarFS libraries. Keeping Rust would have meant maintaining a bridge to those libraries or continuing to call command-line tools. I took on the migration and the work of building, packaging, and testing a pinned engine for each supported distribution. That gave users a known engine with each install and kept image compatibility in upstream DwarFS’s hands.</p>
+          <p>I made Dolphin the starting point because that’s where people already find, open, and copy files. I put common actions and image details in Dolphin’s own menus and Properties dialog, kept mount controls in the tray, and reserved the standalone Utility for deeper inspection. Using those existing surfaces saves users a trip to a separate app for routine tasks. It also means the integration has to honor the behavior people expect from their file manager.</p>
+          <p>Copying out of an image made that expectation concrete. If someone chooses to replace an existing file, the copy stages the new file and applies its permissions before putting it in place. I verified in live Plasma that a permission failure showed an error and left the existing destination intact.</p>
+        </section>
+      </details>
+    </div>
     <figure><a href="../assets/dwarfsctl-contents.webp"><img src="../assets/dwarfsctl-contents.webp" width="1100" height="760" alt="DwarFS Utility displaying the Content Rings map of a sample image"></a><figcaption>Sample project files, shown with KDE’s Breeze style.</figcaption></figure>
+    <dialog class="case-study-dialog" id="dwarfsctl-case-study-dialog" aria-labelledby="dwarfsctl-case-study" hidden>
+      <form method="dialog"><button type="submit" class="case-study-close" autofocus>Close</button></form>
+      <div class="case-study-body"></div>
+    </dialog>
   </article>
   <article class="project-detail" id="plainwright">
     <div><p class="eyebrow">Writing &amp; documents</p><h3>Plainwright</h3><p>A calm, native KDE Markdown editor. Read and edit formatted text in one surface, with contextual tools for headings, lists, tables, and links. The Markdown source stays accessible.</p><p>Work with local images, equations, and Mermaid diagrams, then preview and export a PDF. Documents remain ordinary files, without an account or a proprietary document database.</p><p class="project-meta">Free to use · Proprietary license · Private application source</p><div class="project-links"><a href="https://github.com/UglyEgg/Plainwright">Project &amp; documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/Plainwright/releases/latest">Downloads</a></div></div>
@@ -40,3 +55,5 @@
 </section>
 
 <p class="section-tail">This is a selection. <a href="https://github.com/UglyEgg?tab=repositories">Browse my public repositories on GitHub <span aria-hidden="true">↗</span></a></p>
+
+<script src="../assets/case-study.js" defer></script>
