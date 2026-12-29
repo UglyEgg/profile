@@ -37,14 +37,14 @@ a site build cannot enable HTTPS enforcement.
 
 ## Images
 
-Project screenshots are local WebP copies from the author’s public repositories:
+Project screenshots are local copies from the author’s public repositories:
 
-- [DwarFSctl](https://github.com/UglyEgg/dwarfsctl/blob/main/docs/screenshots/utility-contents.png): sample-image Contents view.
+- [Kairna](https://github.com/UglyEgg/kairna/blob/main/docs/screenshots/utility-contents.png): Size Map of a sample SquashFS image.
 - [Plainwright](https://github.com/UglyEgg/Plainwright/blob/main/images/writing.png): illustrated Markdown document. Plainwright is free to use under a proprietary license; its public repository distributes releases and documentation.
 - [Plasma VPN](https://github.com/UglyEgg/proton-vpn-kde/blob/main/docs/images/overview.png): demo backend with a simulated connection.
 - [Boot Story](https://github.com/UglyEgg/boot-story/blob/main/docs/images/boot-story-overview.png): startup overview.
 - [zRAM Monitor](https://github.com/UglyEgg/zram-monitor/blob/main/screenshots/zram-monitor-dark.png): memory map.
 
-Source captures were retrieved on 14 November 2026. The Nile monitor photograph
+The original captures were retrieved on 14 November 2026. The Nile monitor photograph
 is retained from the original site. No external fonts, image hosts, analytics,
 or browser JavaScript are needed to view the site.

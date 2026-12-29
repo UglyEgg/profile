@@ -7,7 +7,7 @@
 
 <section class="engineering-work" aria-labelledby="engineering-title">
   <div class="section-heading"><h2 id="engineering-title">The work behind the interfaces</h2><span class="section-note">HPC / AI / Distributed systems</span></div>
-  <div class="engineering-intro"><p>At ThisWay Global, I work on Amalgamy.ai, bringing HPC and AI workloads together with the infrastructure they need. My work spans workload planning and allocation, the boundaries between components, and how the resulting system gets deployed and operated.</p><p>Years of being responsible for running systems have a way of changing how you design them. I want to know what happens when a dependency disappears, a request cannot be satisfied, or an upgrade stops halfway through.</p></div>
+  <div class="engineering-intro"><p>At <a href="https://thiswayglobal.com/">ThisWay Global</a>, I work on <a href="https://amalgamy.ai/">Amalgamy.ai</a>, bringing HPC and AI workloads together with the infrastructure they need. My work spans workload planning and allocation, the boundaries between components, and how the resulting system gets deployed and operated.</p><p>Years of being responsible for running systems have a way of changing how you design them. I want to know what happens when a dependency disappears, a request cannot be satisfied, or an upgrade stops halfway through.</p></div>
   <div class="engineering-questions">
     <div><h3>What can actually run?</h3><p>Make requirements and constraints explicit, so placement decisions can be understood and checked.</p></div>
     <div><h3>Where do the parts meet?</h3><p>Give components clear responsibilities and contracts, without tying the whole system to one implementation.</p></div>
@@ -21,13 +21,13 @@
   <article class="feature">
     <div class="feature-copy">
       <p class="eyebrow">Linux desktop / Featured project</p>
-      <h3>DwarFSctl</h3>
+      <h3>Kairna</h3>
       <p class="feature-deck">Compressed images.<br>At home on your desktop.</p>
-      <p>Create, explore, mount, and extract DwarFS images through Dolphin or the standalone DwarFS Utility. The same tools, wherever you need them.</p>
+      <p>Browse DwarFS, SquashFS, and EROFS images in Dolphin. Find a photo, preview it, and extract just that file with Kairna.</p>
       <p class="project-meta">C++ · Qt 6 · KDE Frameworks</p>
-      <div class="project-links"><a href="https://dwfs.entropy.quest/">Visit the project <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/dwarfsctl">Source</a></div>
+      <div class="project-links"><a href="https://kairna.entropy.quest/">Visit the project <span aria-hidden="true">↗</span></a><a href="https://github.com/UglyEgg/kairna">Source</a></div>
     </div>
-    <figure class="feature-image"><a href="assets/dwarfsctl-contents.webp" aria-label="View full DwarFS Utility screenshot"><img src="assets/dwarfsctl-contents.webp" width="1100" height="760" alt="DwarFS Utility showing a Content Rings map of the folders inside a sample image" fetchpriority="high"></a><figcaption>Inside an image, without the guesswork.</figcaption></figure>
+    <figure class="feature-image"><a href="assets/kairna-size-map.png" aria-label="View full Kairna screenshot"><img src="assets/kairna-size-map.png" width="1100" height="740" alt="Kairna showing the Size Map of the Field Notes image" fetchpriority="high"></a><figcaption>Size Map shows which folders take up the most space before compression.</figcaption></figure>
   </article>
   <article class="feature">
     <div class="feature-copy">

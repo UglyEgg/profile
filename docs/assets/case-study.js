@@ -1,6 +1,6 @@
-const trigger = document.getElementById("dwarfsctl-case-study-trigger");
-const fallback = document.getElementById("dwarfsctl-case-study-fallback");
-const dialog = document.getElementById("dwarfsctl-case-study-dialog");
+const trigger = document.getElementById("kairna-case-study-trigger");
+const fallback = document.getElementById("kairna-case-study-fallback");
+const dialog = document.getElementById("kairna-case-study-dialog");
 
 if (typeof dialog.showModal === "function") {
   const body = dialog.querySelector(".case-study-body");
@@ -18,7 +18,7 @@ if (typeof dialog.showModal === "function") {
   trigger.addEventListener("click", openCaseStudy);
   dialog.addEventListener("close", () => trigger.focus({ preventScroll: true }));
 
-  if (window.location.hash === "#" + study.querySelector("h4").id) {
+  if (window.location.hash === "#dwarfsctl-case-study" || window.location.hash === "#" + study.querySelector("h4").id) {
     trigger.scrollIntoView({ block: "center" });
     openCaseStudy();
   }

@@ -14,8 +14,8 @@ SOURCE = ROOT / "docs"
 OUTPUT = ROOT / "site"
 ORIGIN = "https://rmajewski.entropy.quest/"
 PAGES = [
-    ("index.md", "", "Home", "Rich Majewski — Distributed systems & software", "Senior Distributed Systems Engineer working on HPC and AI, workload planning, and operable platforms. Creator of Plainwright, DwarFSctl, and other public software."),
-    ("projects.md", "projects/", "Projects", "Projects — Rich Majewski", "Desktop applications, systems tools, and experiments by Rich Majewski, including DwarFSctl, Plainwright, Plasma VPN, Boot Story, and zRAM Monitor."),
+    ("index.md", "", "Home", "Rich Majewski — Distributed systems & software", "Senior Distributed Systems Engineer working on HPC and AI, workload planning, and operable platforms. Creator of Plainwright, Kairna, and other public software."),
+    ("projects.md", "projects/", "Projects", "Projects — Rich Majewski", "Desktop applications, systems tools, and experiments by Rich Majewski, including Kairna, Plainwright, Plasma VPN, Boot Story, and zRAM Monitor."),
     ("about.md", "about/", "About", "About — Rich Majewski", "Rich Majewski on HPC and AI engineering, architecture, reliability, and three decades of building and operating systems."),
     ("writing.md", "writing/", "Writing", "Writing — Rich Majewski", "Writing on software, reliability, and engineering decisions by Rich Majewski."),
     ("writing/20260328-approaching_v_1.md", "writing/20260328-approaching_v_1/", "Writing", "Approaching v1.0: What Changes — Rich Majewski", "What changes when software becomes something other people depend on: failure handling, compatibility, and the promises an interface makes."),
